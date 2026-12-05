@@ -1,0 +1,101 @@
+[
+  {
+    "setting": "Base",
+    "task": "widowx_spoon_on_towel",
+    "episodes": 30,
+    "success": 0,
+    "rate": 0.0,
+    "ci_low": 0,
+    "ci_high": 11.4
+  },
+  {
+    "setting": "Base",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 30,
+    "success": 0,
+    "rate": 0.0,
+    "ci_low": 0,
+    "ci_high": 11.4
+  },
+  {
+    "setting": "Base",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 30,
+    "success": 0,
+    "rate": 0.0,
+    "ci_low": 0,
+    "ci_high": 11.4
+  },
+  {
+    "setting": "Base",
+    "task": "widowx_stack_cube",
+    "episodes": 30,
+    "success": 0,
+    "rate": 0.0,
+    "ci_low": 0,
+    "ci_high": 11.4
+  },
+  {
+    "setting": "Final",
+    "task": "widowx_spoon_on_towel",
+    "episodes": 30,
+    "success": 30,
+    "rate": 100.0,
+    "ci_low": 88.6,
+    "ci_high": 100
+  },
+  {
+    "setting": "Final",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 30,
+    "success": 25,
+    "rate": 83.3,
+    "ci_low": 66.4,
+    "ci_high": 92.7
+  },
+  {
+    "setting": "Final",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 30,
+    "success": 30,
+    "rate": 100.0,
+    "ci_low": 88.6,
+    "ci_high": 100
+  },
+  {
+    "setting": "Final",
+    "task": "widowx_stack_cube",
+    "episodes": 30,
+    "success": 8,
+    "rate": 26.7,
+    "ci_low": 14.2,
+    "ci_high": 44.4
+  },
+  {
+    "setting": "Research h=5",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 30,
+    "success": 25,
+    "rate": 83.3,
+    "ci_low": 66.4,
+    "ci_high": 92.7
+  },
+  {
+    "setting": "Research h=3",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 30,
+    "success": 25,
+    "rate": 83.3,
+    "ci_low": 66.4,
+    "ci_high": 92.7
+  },
+  {
+    "setting": "Research h=1",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 30,
+    "success": 17,
+    "rate": 56.7,
+    "ci_low": 39.2,
+    "ci_high": 72.6
+  }
+]
