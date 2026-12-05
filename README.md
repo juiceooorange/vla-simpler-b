@@ -164,7 +164,7 @@ python train_head_chunk.py --base-model models/sft-simpler --data data/rollouts 
 | 模型 | T1 spoon | T2 eggplant | T3 carrot | T4 stack cube | A-WidowXScore |
 |---|---:|---:|---:|---:|---:|
 | Base | 0/30 | 0/30 | 0/30 | 0/30 | 0.0 |
-| **Final** | **30/30** | **25/30** | **1/30** | **0/30** | **46.7** |
+| **Final** | **30/30** | **25/30** | **30/30** | **8/30** | **77.5** |
 
 研究对照「动作执行视界」（主任务 T2，同一 checkpoint）：
 
@@ -176,8 +176,8 @@ python train_head_chunk.py --base-model models/sft-simpler --data data/rollouts 
 
 结论：缩短视界没有提升反而下降（H1 被证伪），结果单调递减，与文献报告的"最优中间视界"不符。
 
-A 类新增权重：`checkpoints/det_carrot_s2`（T3 检测器）、`ref_carrot` / `ref_cube`（二阶段精定位 CNN）、
-`yawnet_t3b`（胡萝卜朝向）、`det_cube_s0`（T4 检测器）。
+A 类新增权重：`checkpoints/det_carrot_s2`（T3 滑窗检测器）、`ref_carrot` / `ref_cube_w`（二阶段精定位 CNN）、
+`vloc_t3` / `vloc_t4`（全图目标头）、`yawnet_t3b`（胡萝卜朝向）、`det_cube_s0`（T4 滑窗检测器）。
 视频：`videos/` 共 6 段（T1 成功、T2 成功/失败、T3 成功/失败、T4 失败）。
 A 类报告：`reports/report_A.pdf`（4 页）。逐 episode 记录：`results/A/`。
 
