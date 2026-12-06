@@ -160,5 +160,26 @@
     "rate": 56.7,
     "ci_low": 39.2,
     "ci_high": 72.6
+  },
+  {
+    "setting": "SeedCheck-T3-s0",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 100,
+    "success": 98,
+    "rate": 98.0
+  },
+  {
+    "setting": "SeedCheck-T3-s1",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 100,
+    "success": 94,
+    "rate": 94.0
+  },
+  {
+    "setting": "SeedCheck-T3-s2",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 100,
+    "success": 95,
+    "rate": 95.0
   }
 ]
