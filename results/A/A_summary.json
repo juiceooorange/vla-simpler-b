@@ -36,40 +36,76 @@
     "ci_high": 11.4
   },
   {
-    "setting": "Final",
+    "setting": "Final-100state",
     "task": "widowx_spoon_on_towel",
-    "episodes": 30,
-    "success": 30,
-    "rate": 100.0,
-    "ci_low": 88.6,
-    "ci_high": 100
+    "episodes": 100,
+    "success": 96,
+    "rate": 96.0,
+    "ci_low": 90.2,
+    "ci_high": 98.4
   },
   {
-    "setting": "Final",
+    "setting": "Final-100state",
     "task": "widowx_put_eggplant_in_basket",
-    "episodes": 30,
-    "success": 25,
-    "rate": 83.3,
-    "ci_low": 66.4,
-    "ci_high": 92.7
+    "episodes": 100,
+    "success": 93,
+    "rate": 93.0,
+    "ci_low": 86.3,
+    "ci_high": 96.6
   },
   {
-    "setting": "Final",
+    "setting": "Final-100state",
     "task": "widowx_carrot_on_plate",
-    "episodes": 30,
-    "success": 30,
+    "episodes": 100,
+    "success": 95,
+    "rate": 95.0,
+    "ci_low": 88.8,
+    "ci_high": 97.8
+  },
+  {
+    "setting": "Final-100state",
+    "task": "widowx_stack_cube",
+    "episodes": 100,
+    "success": 93,
+    "rate": 93.0,
+    "ci_low": 86.3,
+    "ci_high": 96.6
+  },
+  {
+    "setting": "Final-official24",
+    "task": "widowx_spoon_on_towel",
+    "episodes": 24,
+    "success": 24,
     "rate": 100.0,
-    "ci_low": 88.6,
+    "ci_low": 86.2,
     "ci_high": 100
   },
   {
-    "setting": "Final",
+    "setting": "Final-official24",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 24,
+    "success": 24,
+    "rate": 100.0,
+    "ci_low": 86.2,
+    "ci_high": 100
+  },
+  {
+    "setting": "Final-official24",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 24,
+    "success": 24,
+    "rate": 100.0,
+    "ci_low": 86.2,
+    "ci_high": 100
+  },
+  {
+    "setting": "Final-official24",
     "task": "widowx_stack_cube",
-    "episodes": 30,
-    "success": 8,
-    "rate": 26.7,
-    "ci_low": 14.2,
-    "ci_high": 44.4
+    "episodes": 24,
+    "success": 23,
+    "rate": 95.8,
+    "ci_low": 79.8,
+    "ci_high": 99.3
   },
   {
     "setting": "Research h=5",
