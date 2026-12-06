@@ -5,7 +5,7 @@
     "episodes": 30,
     "success": 0,
     "rate": 0.0,
-    "ci_low": 0,
+    "ci_low": -0.0,
     "ci_high": 11.4
   },
   {
@@ -14,7 +14,7 @@
     "episodes": 30,
     "success": 0,
     "rate": 0.0,
-    "ci_low": 0,
+    "ci_low": -0.0,
     "ci_high": 11.4
   },
   {
@@ -23,7 +23,7 @@
     "episodes": 30,
     "success": 0,
     "rate": 0.0,
-    "ci_low": 0,
+    "ci_low": -0.0,
     "ci_high": 11.4
   },
   {
@@ -32,7 +32,7 @@
     "episodes": 30,
     "success": 0,
     "rate": 0.0,
-    "ci_low": 0,
+    "ci_low": -0.0,
     "ci_high": 11.4
   },
   {
@@ -78,7 +78,7 @@
     "success": 24,
     "rate": 100.0,
     "ci_low": 86.2,
-    "ci_high": 100
+    "ci_high": 100.0
   },
   {
     "setting": "Final-official24",
@@ -87,7 +87,7 @@
     "success": 24,
     "rate": 100.0,
     "ci_low": 86.2,
-    "ci_high": 100
+    "ci_high": 100.0
   },
   {
     "setting": "Final-official24",
@@ -96,7 +96,7 @@
     "success": 24,
     "rate": 100.0,
     "ci_low": 86.2,
-    "ci_high": 100
+    "ci_high": 100.0
   },
   {
     "setting": "Final-official24",
@@ -106,6 +106,33 @@
     "rate": 95.8,
     "ci_low": 79.8,
     "ci_high": 99.3
+  },
+  {
+    "setting": "Ablation-T4-no-colour",
+    "task": "widowx_stack_cube",
+    "episodes": 100,
+    "success": 63,
+    "rate": 63.0,
+    "ci_low": 53.2,
+    "ci_high": 71.8
+  },
+  {
+    "setting": "Ablation-T4-aug",
+    "task": "widowx_stack_cube",
+    "episodes": 100,
+    "success": 98,
+    "rate": 98.0,
+    "ci_low": 93.0,
+    "ci_high": 99.4
+  },
+  {
+    "setting": "Ablation-T2-aug",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 100,
+    "success": 86,
+    "rate": 86.0,
+    "ci_low": 77.9,
+    "ci_high": 91.5
   },
   {
     "setting": "Research h=5",
