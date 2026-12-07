@@ -1,0 +1,72 @@
+[
+  {
+    "task": "widowx_spoon_on_towel",
+    "episodes": 60,
+    "success": 57,
+    "rate": 95.0,
+    "ci_low": 86.3,
+    "ci_high": 98.3,
+    "placements": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 90,
+    "success": 83,
+    "rate": 92.2,
+    "ci_low": 84.8,
+    "ci_high": 96.2,
+    "placements": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "task": "widowx_carrot_on_plate",
+    "episodes": 60,
+    "success": 55,
+    "rate": 91.7,
+    "ci_low": 81.9,
+    "ci_high": 96.4,
+    "placements": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "task": "widowx_stack_cube",
+    "episodes": 90,
+    "success": 83,
+    "rate": 92.2,
+    "ci_low": 84.8,
+    "ci_high": 96.2,
+    "placements": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+]
