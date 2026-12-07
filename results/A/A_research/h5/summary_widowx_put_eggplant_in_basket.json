@@ -1,0 +1,13 @@
+{
+  "run": "prop2",
+  "checkpoint": "../models/sft-simpler",
+  "task": "widowx_put_eggplant_in_basket",
+  "episodes": 30,
+  "success": 25,
+  "success_rate": 83.33,
+  "mean_steps": 50.77,
+  "mean_elapsed_s": 3.09,
+  "policy": "head",
+  "eval_config": "/data/renxuancheng/mlpj/proj/configs/eval_states.json",
+  "device": "cuda:0"
+}

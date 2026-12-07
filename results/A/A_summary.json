@@ -75,10 +75,10 @@
     "setting": "Final-official24",
     "task": "widowx_spoon_on_towel",
     "episodes": 24,
-    "success": 24,
-    "rate": 100.0,
-    "ci_low": 86.2,
-    "ci_high": 100.0
+    "success": 22,
+    "rate": 91.7,
+    "ci_low": 74.2,
+    "ci_high": 97.7
   },
   {
     "setting": "Final-official24",
