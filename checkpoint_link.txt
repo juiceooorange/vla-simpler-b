@@ -1,6 +1,6 @@
 # Final checkpoint 清单、下载与加载
 
-本仓库 `checkpoints/` 已包含**全部轻量权重**（15 个目录，约 250 MB，不含 7B 基座）。
+本仓库 `checkpoints/` 已包含**全部轻量权重**（16 个目录，约 285 MB，不含 7B 基座）。
 所有路径均为仓库内相对路径，`git clone` 后即可直接评测。
 
 ## 1. 权重清单
@@ -9,7 +9,8 @@
 
 | 目录 | 用途 | 文件 |
 |---|---|---|
-| `det_t1c/` | T1 滑窗定位器（LoRA r=8 + 热力图解码器） | `detector.pt` + `vision_lora/` |
+| `det_t1s2/` | **T1 最终滑窗定位器**（留出集 3 选 1 选中） | `detector.pt` + `vision_lora/` |
+| `det_t1c/` | T1 滑窗定位器（B 类版本，保留对照） | `detector.pt` + `vision_lora/` |
 | `yawnet_t1/` | T1 朝向 CNN | `yawnet.pt` |
 | `vloc2_t1/` | T1 目标点（毛巾）全图头 | `vla_localizer.pt` + `vision_lora/` |
 | `head_prop/` | T2 动作头（MLP 2.4 M，chunk=5，proprio） | `head.pt` + `head_config.json` |
@@ -50,7 +51,8 @@
 ```bash
 export LOCALIZE_KIND=det DET_MODE=vote YAWNET_DIR=checkpoints/yawnet_t1 DST_DIR=checkpoints/vloc2_t1
 export DET_BIAS_SRC=0.001,0.000 DET_BIAS_DST=-0.016,-0.015
-python evaluate.py --policy localize --head-dir checkpoints/det_t1c \
+export SERVO_DESCEND_DZ=0.012 SERVO_PLACE_DZ=0.03
+python evaluate.py --policy localize --head-dir checkpoints/det_t1s2 \
   --checkpoint models/sft-simpler --task widowx_spoon_on_towel --episodes 30 \
   --eval-config configs/eval_states.json --output-dir results/A/A_final30/t1 --no-video
 ```

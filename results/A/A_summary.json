@@ -217,5 +217,77 @@
     "rate": 92.2,
     "ci_low": 84.8,
     "ci_high": 96.2
+  },
+  {
+    "setting": "Final-30state",
+    "task": "widowx_spoon_on_towel",
+    "episodes": 30,
+    "success": 29,
+    "rate": 96.7,
+    "ci_low": 83.3,
+    "ci_high": 99.4
+  },
+  {
+    "setting": "Final-30state",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 30,
+    "success": 29,
+    "rate": 96.7,
+    "ci_low": 83.3,
+    "ci_high": 99.4
+  },
+  {
+    "setting": "Final-30state",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 30,
+    "success": 30,
+    "rate": 100.0,
+    "ci_low": 88.6,
+    "ci_high": 100.0
+  },
+  {
+    "setting": "Final-30state",
+    "task": "widowx_stack_cube",
+    "episodes": 30,
+    "success": 28,
+    "rate": 93.3,
+    "ci_low": 78.7,
+    "ci_high": 98.2
+  },
+  {
+    "setting": "Final-30state-unseen",
+    "task": "widowx_spoon_on_towel",
+    "episodes": 18,
+    "success": 17,
+    "rate": 94.4,
+    "ci_low": 74.2,
+    "ci_high": 99.0
+  },
+  {
+    "setting": "Final-30state-unseen",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 27,
+    "success": 26,
+    "rate": 96.3,
+    "ci_low": 81.7,
+    "ci_high": 99.3
+  },
+  {
+    "setting": "Final-30state-unseen",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 18,
+    "success": 18,
+    "rate": 100.0,
+    "ci_low": 82.4,
+    "ci_high": 100.0
+  },
+  {
+    "setting": "Final-30state-unseen",
+    "task": "widowx_stack_cube",
+    "episodes": 27,
+    "success": 25,
+    "rate": 92.6,
+    "ci_low": 76.6,
+    "ci_high": 97.9
   }
 ]
