@@ -1,0 +1,14 @@
+{
+  "run": "ckptchk",
+  "grasp_rate": 100.0,
+  "checkpoint": "../models/sft-simpler",
+  "task": "widowx_put_eggplant_in_basket",
+  "episodes": 10,
+  "success": 10,
+  "success_rate": 100.0,
+  "mean_steps": 37.6,
+  "mean_elapsed_s": 2.28,
+  "policy": "head",
+  "eval_config": "/data/renxuancheng/mlpj/proj/configs/eval_states.json",
+  "device": "cuda:0"
+}

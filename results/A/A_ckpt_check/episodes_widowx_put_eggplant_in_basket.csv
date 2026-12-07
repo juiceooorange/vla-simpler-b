@@ -1,0 +1,11 @@
+run,checkpoint,task,episode_index,episode_id,obj_init_xy,robot_init_x,robot_init_y,env_seed,model_seed,success,grasped,steps,terminated,truncated,elapsed_s,instruction,error
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,0,0,,0.127,0.06,0,0,1,1,26,1,0,2.42,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,1,1,,0.127,0.06,0,0,1,1,25,1,0,1.3,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,2,2,,0.127,0.06,0,0,1,1,51,1,0,2.85,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,3,3,,0.127,0.06,0,0,1,1,54,1,0,3.5,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,4,4,,0.127,0.06,0,0,1,1,29,1,0,1.57,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,5,5,,0.127,0.06,0,0,1,1,34,1,0,1.86,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,6,6,,0.127,0.06,0,0,1,1,47,1,0,2.54,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,7,7,,0.127,0.06,0,0,1,1,31,1,0,1.67,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,8,8,,0.127,0.06,0,0,1,1,42,1,0,2.91,put eggplant into yellow basket,
+ckptchk,../models/sft-simpler,widowx_put_eggplant_in_basket,9,9,,0.127,0.06,0,0,1,1,37,1,0,2.14,put eggplant into yellow basket,
