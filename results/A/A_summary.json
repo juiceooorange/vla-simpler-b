@@ -361,5 +361,41 @@
     "rate": 54.4,
     "ci_low": 44.2,
     "ci_high": 64.3
+  },
+  {
+    "setting": "Base-official24",
+    "task": "widowx_spoon_on_towel",
+    "episodes": 24,
+    "success": 12,
+    "rate": 50.0,
+    "ci_low": 31.4,
+    "ci_high": 68.6
+  },
+  {
+    "setting": "Base-official24",
+    "task": "widowx_put_eggplant_in_basket",
+    "episodes": 24,
+    "success": 3,
+    "rate": 12.5,
+    "ci_low": 4.3,
+    "ci_high": 31.0
+  },
+  {
+    "setting": "Base-official24",
+    "task": "widowx_carrot_on_plate",
+    "episodes": 24,
+    "success": 6,
+    "rate": 25.0,
+    "ci_low": 12.0,
+    "ci_high": 44.9
+  },
+  {
+    "setting": "Base-official24",
+    "task": "widowx_stack_cube",
+    "episodes": 24,
+    "success": 6,
+    "rate": 25.0,
+    "ci_low": 12.0,
+    "ci_high": 44.9
   }
 ]
