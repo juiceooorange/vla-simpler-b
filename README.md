@@ -200,6 +200,10 @@ Final 配置评测前冻结：T1 = `det_t1s2` + 下降 0.012 / 释放 0.03。
 | Base（本工作，同一协议） | 50.0 | 12.5 | 25.0 | 25.0 | 28.13 |
 | **Final（本工作，冻结配置）** | **91.7** | **100.0** | **100.0** | **95.8** | **96.88** |
 
+复算本表 Final 行时，请使用 [T1](results/A/A_final24_t1frozen/episodes_widowx_spoon_on_towel.csv)、[T2](results/A/A_final24/t2/episodes_widowx_put_eggplant_in_basket.csv)、[T3](results/A/A_final24/t3/episodes_widowx_carrot_on_plate.csv)、[T4](results/A/A_final24/t4/episodes_widowx_stack_cube.csv) 的逐局记录，四项分别成功 22、24、24、23 次。
+
+`results/A/A_final24/t1/` 保留了冻结前的 T1 结果，目录中还有一份 T4 的 100 局记录。直接合并 `A_final24/` 下的全部 CSV 会混入其他评测。
+
 24 trial 中 14 个位姿属于训练分布，该口径偏乐观，仅用于与公开数字对齐。
 
 ### 11.4 每任务的感知与执行
